@@ -1,7 +1,7 @@
 # Egocentric Dataset  for Physical AI and Robotics
 The dataset contains **4,050** hours of first-person videos for **egocentric vision** and **egocentric tracking**. Featuring multimodal data from egocentric views, it includes **data annotations** and **motion capture** for extracting **3d poses**. It provides detailed **3d objects and 3d scenes** using visual data from VR headsets to analyze **hands motions** and **pose estimations**. 
 
-<img width="1744" height="708" alt="image" src="https://github.com/user-attachments/assets/70e61213-5f76-4bd1-bf5d-b4c8cae7d2ac" />
+https://github.com/user-attachments/assets/bb814ba0-3c00-46a5-9fe3-91c6f0a8ce43
 
 By utilizing this dataset, researchers and developers can advance **egocentric vision systems**, train robotic manipulation policies, and benchmark **object detection** algorithms on real-world first-person footage with precise **3D pose annotations**. - **[Get the data](https://unidata.pro/datasets/egocentric-video/?utm_source=github&utm_medium=referral&utm_campaign=egocentric-video)**
 
